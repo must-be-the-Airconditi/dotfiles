@@ -30,6 +30,8 @@ dotfiles/
 │   ├── niri/                # config.kdl + screenshot.sh
 │   ├── mango/               # config.conf
 │   ├── waybar/              # config.jsonc / style.css / scripts/
+│   ├── mako/                # 通知外观（毛玻璃、分组、紧急样式）
+│   ├── fuzzel/              # fuzzel.ini 启动器配色与圆角
 │   ├── quickshell/          # wallfx/ 壁纸选择器与转场（QML + shader）
 │   ├── micro/               # bindings.json
 │   ├── geany/               # geany.conf / keybindings.conf / 配色

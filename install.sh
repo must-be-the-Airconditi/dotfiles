@@ -232,6 +232,8 @@ LINKS=(
   "configs/micro|$HOME/.config/micro"
   "configs/geany|$HOME/.config/geany"
   "configs/kitty|$HOME/.config/kitty"
+  "configs/mako|$HOME/.config/mako"
+  "configs/fuzzel|$HOME/.config/fuzzel"
   "configs/quickshell|$HOME/.config/quickshell"
   "home/zshrc|$HOME/.zshrc"
   "bin/wallpaper.sh|$HOME/.local/bin/wallpaper"

@@ -1,0 +1,29 @@
+# --- 基础外观 ---
+background-color=#1e1e2ecc
+text-color=#cdd6f4
+border-color=#89b4fa
+border-size=2
+border-radius=10
+font=JetBrainsMono Nerd Font 11
+padding=15
+margin=12
+anchor=top-right
+layer=overlay
+
+# --- 行为 ---
+default-timeout=5000
+ignore-timeout=0
+max-visible=5
+group-by=app-name
+
+# --- 图标 ---
+icon-path=/usr/share/icons/Papirus-Dark
+max-icon-size=48
+
+# --- 紧急通知特殊样式 ---
+[urgency=critical]
+border-color=#f38ba8
+default-timeout=0
+
+[category=system]
+border-color=#fab387
