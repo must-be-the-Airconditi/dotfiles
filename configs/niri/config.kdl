@@ -15,7 +15,7 @@ input {
 }
 
 // 自动启动项
-spawn-at-startup "sh" "-c" "rm -f ~/.cache/waybar-weather-mode && waybar"
+spawn-at-startup "sh" "-c" "rm -f \"$HOME/.cache/waybar-weather-mode\" && waybar"
 spawn-at-startup "awww-daemon"
 spawn-at-startup "sh" "-c" "sleep 0.6 && awww img \"$HOME/Pictures/wallpapers/f1-rb22.jpg\" --transition-type none"
 spawn-at-startup "mako"
@@ -62,7 +62,7 @@ binds {
     // 窗口最大化 (由脚本生成)
     Mod+F { maximize-column; }
     // 截图快捷键
-    Mod+Shift+S { spawn "/home/usernameless/.config/niri/screenshot.sh"; }
+    Mod+Shift+S { spawn "sh" "-c" "$HOME/.config/niri/screenshot.sh"; }
 
     // 截图快捷键
 
@@ -81,7 +81,7 @@ binds {
     Mod+3 { focus-workspace 3; }
 
     // 换壁纸：fuzzel 里选一张，用 wallfx 的像素殖民地转场
-    Mod+W { spawn "/home/usernameless/.local/bin/wallpaper-pick"; }
+    Mod+W { spawn "sh" "-c" "$HOME/.local/bin/wallpaper-pick"; }
 }
 
 window-rule {
@@ -133,7 +133,7 @@ layer-rule {
     }
 }
 
-spawn-at-startup "sh" "-c" "sleep 2 && env DESKTOPINTEGRATION=1 /home/usernameless/AppImages/devsidecar.appimage --no-sandbox"
+spawn-at-startup "sh" "-c" "sleep 2 && env DESKTOPINTEGRATION=1 \"$HOME/AppImages/devsidecar.appimage\" --no-sandbox"
 
 window-rule {
     match title=".*HMCL.*|.*Hello Minecraft.*"
