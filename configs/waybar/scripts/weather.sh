@@ -3,9 +3,7 @@ CITY="Hefei" # 空着则自动通过 IP 定位，也可填 "Beijing", "Shanghai"
 LANG_CODE="zh" # 中文
 
 # 使用 jq 构造 Waybar 需要的 JSON 格式
-# 先走 https；若被代理/证书拦了取不到数据，再退回 http
-weather=$(curl -s --max-time 6 "https://wttr.in/${CITY}?format=j1&lang=${LANG_CODE}")
-[ -n "$weather" ] || weather=$(curl -s --max-time 6 "http://wttr.in/${CITY}?format=j1&lang=${LANG_CODE}")
+weather=$(curl -s "http://wttr.in/${CITY}?format=j1&lang=${LANG_CODE}")
 
 if [ -z "$weather" ]; then
     echo '{"text": "󰖐 N/A", "tooltip": "无法获取天气数据"}'

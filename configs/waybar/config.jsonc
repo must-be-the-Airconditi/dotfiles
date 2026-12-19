@@ -108,20 +108,21 @@
     },
     "custom/power": {
         "format": "\u23fb",
-        "on-click": "sh -c '$HOME/.config/waybar/scripts/power_menu.sh'",
+        "on-click": "/home/usernameless/.config/waybar/power_menu.sh",
         "tooltip": false
     },
     "custom/clock": {
-        "exec": "sh -c '$HOME/.config/waybar/scripts/toggle_clock.sh'",
+        "exec": "/home/usernameless/.config/waybar/toggle_clock.sh",
         "interval": 1,
         "signal": 8,
-        "on-click": "sh -c '$HOME/.config/waybar/scripts/toggle_clock.sh toggle'",
+        "on-click": "/home/usernameless/.config/waybar/toggle_clock.sh toggle",
         "on-click-right": "khal interactive"
     },
-        "custom/weather": {
-        "exec": "sh -c '$HOME/.config/waybar/scripts/weather.sh'",
-        "interval": 900,
-        "return-type": "json",
-        "tooltip": true
-    }
+"custom/weather": {
+    "exec": "~/.config/waybar/scripts/weather-wrapper.sh",
+    "interval": 900,
+    "return-type": "json",
+    "tooltip": true,
+    "on-click": "~/.config/waybar/scripts/weather-wrapper.sh"
+ 	},
 }
