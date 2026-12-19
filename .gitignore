@@ -72,3 +72,6 @@ desktop.ini
 # Python 缓存（wallfx 是 Python 脚本）
 __pycache__/
 *.pyc
+
+# 通用备份后缀，如 .bak2 .bak3
+*.bak*
